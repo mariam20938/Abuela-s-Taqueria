@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Abuela’s Taqueria | Dallas</title>
+<meta name="claude:search" content="A bilingual English and Spanish website for Abuela’s Taqueria, a Mexican restaurant in Dallas. Visitors read the menu, check opening hours, call, order online and get directions. Cobalt blue, marigold and chile red with a tile pattern.">
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fffdf6;--ink:#17224d;--blue:#1d3a9e;--gold:#ffb81c;--red:#c92f1d;--line:#d9d5c4;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1630;--ink:#f4f0e2;--line:#2c3762}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f1630;--ink:#f4f0e2;--line:#2c3762}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Karla,system-ui,sans-serif}
+h1,h2{font-family:"Alfa Slab One",Georgia,serif;font-weight:400;line-height:1.08;margin:0}
+.wrap{max-width:900px;margin:auto;padding:0 20px}
+header{background:var(--blue);color:#fff;padding:16px 0 48px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px}
+nav a{color:#fff;margin-right:14px;text-decoration:none;font-weight:700}
+button{font:700 15px Karla,sans-serif;background:none;color:#fff;border:2px solid #fff;border-radius:20px;padding:6px 14px;cursor:pointer}
+h1{font-size:clamp(3rem,13vw,6.5rem);color:var(--gold);margin:44px 0 12px}
+.btn{display:inline-block;padding:12px 22px;border-radius:30px;font-weight:700;text-decoration:none;margin:8px 8px 0 0;background:var(--gold);color:#17224d}
+.alt{background:var(--red);color:#fff}
+.tiles{height:36px;background:conic-gradient(from 45deg,var(--gold) 25%,var(--red) 0 50%,var(--gold) 0 75%,var(--blue) 0) 0 0/36px 36px}
+section{padding:48px 0 8px}h2{font-size:2rem;margin-bottom:8px}
+.menu{columns:2 320px;column-gap:48px}
+.cat{break-inside:avoid;margin:20px 0}
+h3{margin:0 0 4px;color:var(--red);font-size:1.25rem}
+ul{list-style:none;padding:0;margin:0}
+li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dotted var(--line);padding:6px 0}
+li b{white-space:nowrap}
+.today{background:var(--gold);color:#17224d;font-weight:700;padding-left:8px;padding-right:8px}
+a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+header{text-align:center}nav{text-align:left}
+h1{text-shadow:4px 4px 0 var(--red),8px 8px 0 #0b1a55;transform:rotate(-2deg)}
+.flags{display:flex;height:34px;background:var(--blue)}.flags i{flex:1;clip-path:polygon(0 0,100% 0,100% 55%,50% 100%,0 55%)}
+.flags i:nth-child(3n+1){background:var(--gold)}.flags i:nth-child(3n+2){background:var(--red)}.flags i:nth-child(3n){background:#15945c}
+.taco{display:block;width:min(300px,80%);margin:24px auto 0}
+.cat{border:3px solid var(--blue);border-radius:120px 120px 14px 14px;padding:30px 18px 14px}
+.cat h3{text-align:center;font-family:"Alfa Slab One",serif;font-weight:400;margin-bottom:10px}
+h2{text-align:center}
+footer{margin-top:48px;background:var(--blue);color:#fff;padding:28px 0;text-align:center}
+</style>
+</head>
+<body>
+<div class="flags" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<header><div class="wrap">
+<nav><div><a href="#menu" data-es="Menú">Menu</a><a href="#visit" data-es="Visítanos">Visit</a></div><button id="lang">Español</button></nav>
+<svg class="taco" viewBox="0 0 200 110" aria-hidden="true"><g fill="#15945c"><circle cx="45" cy="55" r="20"/><circle cx="78" cy="37" r="22"/><circle cx="122" cy="37" r="22"/><circle cx="156" cy="56" r="20"/></g><g fill="#8a3b1c"><circle cx="62" cy="52" r="18"/><circle cx="100" cy="42" r="21"/><circle cx="138" cy="52" r="18"/></g><g fill="#c92f1d"><circle cx="78" cy="45" r="9"/><circle cx="125" cy="46" r="9"/></g><path d="M15 105C15 30 185 30 185 105Z" fill="#ffb81c" stroke="#c97a00" stroke-width="4"/></svg>
+<h1>Abuela’s Taqueria</h1>
+<p lang="es">Con el auténtico sabor casero.</p>
+<p data-es="Tacos de trompo, quesabirrias, gorditas y pupusas en Oak Cliff, Dallas.">Trompo tacos, quesabirrias, gorditas and pupusas in Oak Cliff, Dallas.</p>
+<a class="btn" href="https://www.doordash.com/store/abuelas-taqueria-dallas-27820366/" target="_blank" rel="noopener" data-es="Ordenar en línea">Order online</a>
+<a class="btn alt" href="tel:+12142727620" data-es="Llamar">Call</a>
+</div></header>
+<div class="tiles"></div>
+<main class="wrap">
+<section id="menu"><h2 data-es="El menú">The menu</h2>
+<div class="menu" id="m"></div>
+<p data-es="También: burritos, tortas, pupusas, hamburguesas, menudo y aguas frescas. Los precios pueden cambiar.">Also serving burritos, tortas, pupusas, hamburgers, menudo and aguas frescas. Prices may change.</p></section>
+<section id="visit"><h2 data-es="Visítanos">Visit us</h2>
+<p>2503 S Beckley Ave #100, Dallas, TX 75224<br><a href="tel:+12142727620">(214) 272-7620</a></p>
+<ul id="h"></ul>
+<a class="btn alt" href="https://maps.app.goo.gl/ViJPGnLrGeav7HaG6" target="_blank" rel="noopener" data-es="Cómo llegar">Get directions</a>
+<a class="btn" href="https://www.instagram.com/abuelas.taqueria" target="_blank" rel="noopener">Instagram</a>
+</section>
+</main>
+<footer>Abuela’s Taqueria, Dallas</footer>
+<script>
+const menu=[
+["Tacos de trompo","Tacos de trompo",[["10 tacos","10 tacos",21.99],["20 tacos","20 tacos",33.99],["30 tacos","30 tacos",42.99]]],
+["Plates","Platillos",[["3 tacos, rice and beans","3 tacos, arroz y frijoles",10.99],["3 quesabirrias with consomé","3 quesabirrias con consomé",11.99],["2 gorditas, rice and beans","2 gorditas, arroz y frijoles",10.99],["2 sopes, rice and beans","2 sopes, arroz y frijoles",8.99],["Shrimp or fish broth","Caldo de camarón o pescado",14.99]]],
+["Breakfast","Desayunos",[["Breakfast taco","Taco de huevito",2.49],["2 eggs, rice and beans","2 huevos, arroz y frijoles",9.99],["Chilaquiles with 2 eggs","Chilaquiles con 2 huevos",12.99],["Chilaquiles with eggs and meat","Chilaquiles con huevos y carne",14.99]]],
+["Quesadillas and gorditas","Quesadillas y gorditas",[["Pastor quesadilla","Quesadilla de pastor",10.99],["Birria quesadilla","Quesadilla de birria",10.99],["Fajita quesadilla","Quesadilla de fajita",11.99],["Gordita","Gordita",3.75]]]];
+let es=false;
+const days=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],dias=["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"];
+function draw(){
+document.getElementById("m").innerHTML=menu.map(c=>`<div class="cat"><h3>${c[es?1:0]}</h3><ul>${c[2].map(i=>`<li><span>${i[es?1:0]}</span><b>$${i[2]}</b></li>`).join("")}</ul></div>`).join("");
+const t=new Intl.DateTimeFormat("en-US",{weekday:"long",timeZone:"America/Chicago"}).format(new Date());
+document.getElementById("h").innerHTML=days.map((d,i)=>`<li class="${d===t?"today":""}"><span>${es?dias[i]:d}</span><span>9 AM – ${i>4?10:9} PM</span></li>`).join("");
+}
+document.getElementById("lang").onclick=e=>{es=!es;document.documentElement.lang=es?"es":"en";e.target.textContent=es?"English":"Español";
+document.querySelectorAll("[data-es]").forEach(n=>{n.dataset.en??=n.textContent;n.textContent=es?n.dataset.es:n.dataset.en});draw()};
+draw();
+</script>
+</body>
+</html>
